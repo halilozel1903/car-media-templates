@@ -70,7 +70,7 @@ fun CatalogPreview(catalog: Catalog, startTab: String, onPlay: (CatalogItem) -> 
             )
             val opened = page
             Row(
-                Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 10.dp),
+                Modifier.fillMaxWidth().padding(horizontal = 24.dp, vertical = 6.dp),
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
@@ -129,7 +129,7 @@ fun CatalogPreview(catalog: Catalog, startTab: String, onPlay: (CatalogItem) -> 
 private fun GridCell(item: CatalogItem, section: CatalogSection.Grid, onClick: (CatalogItem) -> Unit) {
     val width = when (section.size) {
         GridSize.Small -> 96.dp
-        GridSize.Medium -> 128.dp
+        GridSize.Medium -> 112.dp
         GridSize.Large -> 168.dp
         GridSize.ExtraLarge -> 220.dp
     }
