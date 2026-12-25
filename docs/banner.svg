@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-label="car-media-templates: a car display with tabs, a grid of artwork and a playback bar">
+  <rect width="1280" height="480" fill="#26303F"/>
+  <text x="72" y="236" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="47" font-weight="700" fill="#FFFFFF">car-media-templates</text>
+  <text x="72" y="300" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="25" fill="#B5C2D6">Browse screens for media apps</text>
+  <text x="72" y="336" font-family="Helvetica Neue, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="25" fill="#B5C2D6">on Android Auto</text>
+  <path d="M560 480c40-170 140-250 330-250h390v250z" fill="#0D1016"/>
+  <rect x="612" y="60" width="604" height="342" rx="26" fill="#07090D"/>
+  <rect x="628" y="76" width="572" height="310" rx="14" fill="#171B24"/>
+  <rect x="628" y="76" width="66" height="310" rx="14" fill="#10131A"/>
+  <circle cx="661" cy="118" r="15" fill="#5AC8A8"/><circle cx="661" cy="168" r="15" fill="#3A4152"/><circle cx="661" cy="218" r="15" fill="#3A4152"/><circle cx="661" cy="350" r="7" fill="#8A93A6"/>
+  <rect x="716" y="94" width="104" height="30" rx="15" fill="#5AC8A8"/><rect x="832" y="94" width="104" height="30" rx="15" fill="#2A303D"/><rect x="948" y="94" width="104" height="30" rx="15" fill="#2A303D"/>
+  <rect x="716" y="146" width="120" height="120" rx="14" fill="#D96C5B"/>
+  <g transform="translate(716 146)"><circle cx="60" cy="60" r="34" fill="#FFE3A3"/><circle cx="60" cy="60" r="10" fill="#D96C5B"/></g>
+  <rect x="860" y="146" width="120" height="120" rx="14" fill="#3F6C8F"/>
+  <g transform="translate(860 146)"><path d="M12 92l34-48 24 30 16-18 22 36z" fill="#BFE0F2"/></g>
+  <rect x="1004" y="146" width="120" height="120" rx="14" fill="#6A5BB0"/>
+  <g transform="translate(1004 146)"><path d="M24 60q12-34 24 0t24 0 24 0" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round"/></g>
+  <rect x="716" y="280" width="84" height="9" rx="4.500" fill="#E8ECF4"/><rect x="860" y="280" width="98" height="9" rx="4.500" fill="#E8ECF4"/><rect x="1004" y="280" width="70" height="9" rx="4.500" fill="#E8ECF4"/>
+  <rect x="716" y="310" width="464" height="58" rx="16" fill="#232936"/>
+  <rect x="726" y="320" width="38" height="38" rx="8" fill="#D96C5B"/><rect x="780" y="328" width="130" height="8" rx="4" fill="#E8ECF4"/><rect x="780" y="344" width="84" height="7" rx="3.500" fill="#7C869B"/>
+  <circle cx="1148" cy="339" r="18" fill="#5AC8A8"/><path d="M1142 330v18M1153 330v18" stroke="#0D1016" stroke-width="5" stroke-linecap="round"/>
+</svg>
